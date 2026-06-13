@@ -1,0 +1,9 @@
+.venv/
+.mineru_venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+storage/
+*.log
